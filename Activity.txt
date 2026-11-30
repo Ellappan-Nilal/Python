@@ -293,5 +293,59 @@ Print a right-angle triangle pattern.
 29. Create a function that returns multiple values: addition, subtraction, and multiplication of two numbers.
 30. Create a function to calculate the factorial of a given number.
 
+📢 *Python Practical Assignment*
+
+*Topics: Functions, `*args` and `**kwargs`*
+
+Students, practice the following questions to improve your Python programming and logical thinking skills.
+
+*🔹 Part 1: Python Functions*
+
+1. Create a function that accepts two numbers and returns their sum.
+2. Create a function that checks whether a number is even or odd.
+3. Create a function that accepts three numbers and returns the largest number.
+4. Create a function to calculate the factorial of a number.
+5. Create a function that accepts a string and returns the reversed string.
+6. Create a function that prints the multiplication table of a given number.
+7. Create a function that checks whether a string is a palindrome.
+8. Create a function that accepts a list and returns the sum of all elements.
+
+*🔹 Part 2: `*args`*
+
+9. Create a function that accepts multiple numbers using `*args` and prints all numbers.
+10. Create a function that calculates the sum of multiple numbers using `*args`.
+11. Create a function that calculates the average of all numbers passed using `*args`.
+12. Create a function that finds the largest number using `*args` without using `max()`.
+13. Create a function that finds the smallest number using `*args` without using `min()`.
+14. Create a function that counts the total number of arguments passed.
+15. Create a function that prints only even numbers from the given `*args`.
+16. Create a function that accepts multiple names and prints names having more than five characters.
+17. Create a function that calculates the product of all numbers passed using `*args`.
+18. Create a function that separates positive and negative numbers from the given `*args`.
+
+*🔹 Part 3: `**kwargs`*
+
+19. Create a function that accepts student details using `**kwargs` and displays all details.
+20. Create a function that accepts employee details such as name, age, salary and department.
+21. Create a function that traverses the received `kwargs` and prints all keys and values.
+22. Create a function that counts the number of keyword arguments passed.
+23. Create a function that checks whether the "email" key exists in the received `kwargs`.
+24. Create a function that accepts subject names and marks using `**kwargs` and calculates total marks.
+25. Create a function that accepts product details and displays products whose price is greater than 1000.
+26. Create a function that accepts employee details and displays only employee names and salaries.
+27. Create a function that finds the highest marks from the subject marks passed using `**kwargs`.
+28. Create a function that checks whether the "city" key exists. If it exists, print its value; otherwise, print "City not provided".
+
+*🔹 Part 4: Combined `*args` and `**kwargs`*
+
+29. Create a function that accepts multiple numbers using `*args` and student information using `**kwargs`. Display both separately.
+30. Create a function that accepts a student's name as a normal argument, multiple subject marks using `*args`, and additional details using `**kwargs`.
+31. Create a function that accepts multiple product prices using `*args` and product information using `**kwargs`. Calculate the total price.
+32. Create a function that accepts multiple employee salaries using `*args` and department details using `**kwargs`. Display salaries greater than 30,000.
+33. Create a function that accepts multiple numbers using `*args` and a multiplier using `**kwargs`. Multiply every number by the given multiplier.
+34. Create a function that accepts multiple names using `*args` and additional information using `**kwargs`. Display all names and information separately.
+35. Create a function that accepts multiple marks using `*args` and student details using `**kwargs`. Calculate the average marks and display student information.
+
+
 ━━━━━━━━━━━━━━━━━━
    
