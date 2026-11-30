@@ -247,4 +247,51 @@ Stop the loop when the number reaches 15 using break.
 Nested :- Print a square pattern of stars (5 rows and 5 columns).
 
 Print a right-angle triangle pattern.
+
+*1️⃣ Shallow Copy & Deep Copy*
+
+1. What is the difference between shallow copy and deep copy in Python?
+2. Create a list and make a shallow copy using the `copy()` method. Print both lists.
+3. Create a nested list and make a shallow copy. Modify an inner list and observe what happens to the original list.
+4. Create a deep copy of a nested list using the `deepcopy()` method. Modify the copied list and check whether the original list changes.
+5. What is the difference between `=` assignment and `copy()` in Python?
+
+*2️⃣ List Comprehension*
+
+6. Create a list of squares of numbers from 1 to 10 using list comprehension.
+7. Create a list containing only even numbers from 1 to 20.
+8. Convert all strings in a list to uppercase using list comprehension.
+9. Create a list of numbers greater than 10 from an existing list.
+10. Create a list of even numbers and odd numbers separately using list comprehension.
+
+*3️⃣ Zip() Function*
+
+11. Create two lists containing student names and marks. Combine them using `zip()`.
+12. Create two lists of numbers and use `zip()` to add corresponding elements.
+13. What happens when two lists of different lengths are passed to `zip()`?
+14. Create two lists containing product names and prices. Combine them using `zip()` and display each product with its price.
+
+*4️⃣ Enumerate() Function*
+
+15. Create a list of five student names and print each name with its index using `enumerate()`.
+16. Write a program to display list elements with numbering starting from 1 using `enumerate()`.
+17. Use `enumerate()` to find the index of a particular element in a list.
+18. What is the difference between `enumerate()` and `range()`?
+
+*5️⃣ Python Functions*
+
+19. Create a function that accepts two numbers as parameters and prints their addition.
+20. Create a function that accepts a number and returns its square.
+21. Create a function that accepts a name as an argument and displays a welcome message.
+22. Create a function with a default argument for the city name. If no city is passed, display Bangalore.
+23. Create a function that accepts two numbers and returns the largest number.
+24. Create a function that accepts three parameters: name, age, and course. Call the function using keyword arguments.
+25. Create a function using `*args` to accept multiple numbers and calculate their sum.
+26. Create a function using `**kwargs` to accept student details such as name, age, and department.
+27. Create a function that checks whether a given number is even or odd.
+28. Create a function that accepts a list of numbers and returns the maximum value.
+29. Create a function that returns multiple values: addition, subtraction, and multiplication of two numbers.
+30. Create a function to calculate the factorial of a given number.
+
+━━━━━━━━━━━━━━━━━━
    
