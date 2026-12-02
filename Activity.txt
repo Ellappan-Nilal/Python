@@ -346,6 +346,24 @@ Students, practice the following questions to improve your Python programming an
 34. Create a function that accepts multiple names using `*args` and additional information using `**kwargs`. Display all names and information separately.
 35. Create a function that accepts multiple marks using `*args` and student details using `**kwargs`. Calculate the average marks and display student information.
 
+1. Even or Odd: Write a Python program to check whether a given number is even or odd.
+
+2. Largest of Three Numbers: Write a program to find the largest among three numbers entered by the user.
+
+3. Multiplication Table: Write a program to print the multiplication table of a number entered by the user.
+
+4. Factorial: Write a program to calculate the factorial of a given number.
+
+5. Prime Number: Write a program to check whether a given number is prime or not.
+
+6. Reverse a String: Write a program to reverse a string without using a built-in reverse function.
+
+7. Palindrome: Write a program to check whether a given string is a palindrome or not.
+
+8. Largest Element in a List: Write a program to find the largest element in a list without using the max() function.
+
+9. Count Vowels: Write a program to count the total number of vowels in a given string.
+
 
 ━━━━━━━━━━━━━━━━━━
    
