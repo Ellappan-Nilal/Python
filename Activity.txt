@@ -365,5 +365,22 @@ Students, practice the following questions to improve your Python programming an
 9. Count Vowels: Write a program to count the total number of vowels in a given string.
 
 
+Section 1: Functions using def (1–8)
+1. Write a function to check whether a number is even or odd.
+2. Create a function to find the factorial of a number.
+3. Write a function to find the largest of three numbers.
+4. Create a function to check whether a number is prime.
+5. Write a function to reverse a string.
+6. Create a function that accepts a list and returns the sum of all elements.
+7. Write a function to count vowels in a given string.
+8. Create a function that accepts a list and returns only unique elements.
+Section 2: Lambda Functions (9–13)
+9. Create a lambda function to calculate the square of a number.
+10. Write a lambda function to find the maximum of two numbers.
+11. Use lambda with map() to calculate the square of every element in a list.
+12. Use lambda with filter() to extract even numbers from a list.
+13. Use lambda with sorted() to sort a list of tuples based on the second element.
+
+
 ━━━━━━━━━━━━━━━━━━
    
