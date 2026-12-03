@@ -394,6 +394,47 @@ Section 2: Lambda Functions (9–13)
 12. Use lambda with filter() to extract even numbers from a list.
 13. Use lambda with sorted() to sort a list of tuples based on the second element.
 
+Basic Level (1–5)
+1. Create a Student class with attributes name, age, and course. Create three objects and display their details.
+
+2. Create a BankAccount class with deposit() and withdraw() methods. Display the updated balance.
+
+3. Create a Car class with a method start(). Create two different car objects and call the method.
+
+4. Create an Employee class with a constructor that initializes employee ID, name, and salary.
+
+5. Create a Rectangle class with methods to calculate area and perimeter.
+Encapsulation (6–9)
+6. Create a BankAccount class with a private balance. Implement deposit, withdrawal, and balance display methods.
+
+7. Create an Employee class with a private salary attribute. Provide getter and setter methods to access and update salary.
+
+8. Create a Student class where marks cannot be directly modified without validation. Marks must be between 0 and 100.
+
+9. Create a Product class with private price and quantity attributes. Calculate the total product value using a method.
+Inheritance (10–13)
+10. Create a Person class and inherit it into a Student class. Display name, age, and roll number.
+
+11. Create a Vehicle parent class and Car and Bike child classes. Demonstrate inherited methods.
+
+12. Create a Company class and inherit it into Manager and Developer classes. Display employee details and department.
+
+13. Demonstrate multilevel inheritance using Person → Employee → Manager.
+Polymorphism (14–17)
+14. Create a Shape class with an area() method. Override it in Circle, Rectangle, and Triangle.
+
+15. Create Dog, Cat, and Cow classes with a common sound() method. Demonstrate polymorphism.
+
+16. Create a payment system with CreditCard, UPI, and Cash classes. Each class should implement pay() differently.
+
+17. Create a Notification class with a send() method. Override it in EmailNotification, SMSNotification, and WhatsAppNotification.
+Abstraction (18–20)
+18. Create an abstract class Vehicle with an abstract method start(). Implement it in Car and Bike.
+
+19. Create an abstract class Payment with an abstract method process_payment(). Implement it in UPIPayment and CardPayment.
+
+20. Create an abstract class Employee with an abstract method calculate_salary(). Implement it in FullTimeEmployee and PartTimeEmployee.
+
 
 ━━━━━━━━━━━━━━━━━━
    
