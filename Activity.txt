@@ -356,6 +356,19 @@ Students, practice the following questions to improve your Python programming an
 
 5. Prime Number: Write a program to check whether a given number is prime or not.
 
+Section 4: Decorators (19–23)
+19. Create a decorator that prints "Function Started" before executing a function.
+20. Create a decorator that prints "Function Completed" after executing a function.
+21. Create a decorator that calculates and prints the execution time of a function.
+22. Create a decorator that checks whether the user is authorized before executing a function.
+23. Create a decorator that converts the output of a function into uppercase.
+Section 5: Generators (24–28)
+24. Create a generator function that generates numbers from 1 to 10 using yield.
+25. Create a generator to generate even numbers up to a given limit.
+26. Create a generator function to generate the Fibonacci series.
+27. Create a generator that reads a list and returns one element at a time.
+28. Create a generator that generates the multiplication table of a given number.
+
 6. Reverse a String: Write a program to reverse a string without using a built-in reverse function.
 
 7. Palindrome: Write a program to check whether a given string is a palindrome or not.
