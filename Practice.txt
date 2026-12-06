@@ -1,0 +1,62 @@
+1. Write a Python program to swap two numbers without using a third variable.
+2. Write a Python program to reverse a string without using built-in functions.
+3. Write a Python program to check whether a number is even or odd.
+4. Write a Python program to find the factorial of a number.
+5. Write a Python program to generate the Fibonacci series.
+6. Write a Python program to check whether a number is prime.
+7. Write a Python program to check whether a string is a palindrome.
+8. Write a Python program to check whether a number is an Armstrong number.
+9. Write a Python program to find the sum of digits of a number.
+10. Write a Python program to count the number of digits in an integer.
+
+##
+
+11. Write a Python program to count vowels and consonants in a string.
+12. Write a Python program to count the frequency of each character in a string.
+13. Write a Python program to check whether two strings are anagrams.
+14. Write a Python program to find the first non-repeating character in a string.
+15. Write a Python program to remove duplicate characters from a string.
+16. Write a Python program to find the longest word in a sentence.
+17. Write a Python program to reverse each word in a sentence.
+18. Write a Python program to count the number of words in a string.
+19. Write a Python program to find the maximum occurring character in a string.
+20. Write a Python program to check whether a string contains only digits.
+
+##
+
+21. Write a Python program to find the largest element in a list.
+22. Write a Python program to find the second-largest element in a list.
+23. Write a Python program to remove duplicates from a list.
+24. Write a Python program to find duplicate elements in a list.
+25. Write a Python program to sort a list without using the sort() function.
+26. Write a Python program to find common elements between two lists.
+27. Write a Python program to find the missing number in a list.
+28. Write a Python program to move all zeros to the end of a list.
+29. Write a Python program to find the sum of all elements in a list without using sum().
+30. Write a Python program to flatten a nested list.
+
+##
+
+31. Write a Python program to find all prime numbers within a given range.
+32. Write a Python program to check whether a number is a perfect number.
+33. Write a Python program to reverse an integer.
+34. Write a Python program to find the GCD of two numbers.
+35. Write a Python program to find the LCM of two numbers.
+36. Write a Python program to check whether a number is a strong number.
+37. Write a Python program to find the power of a number without using the \*\* operator.
+38. Write a Python program to print a multiplication table.
+39. Write a Python program to find the second-largest digit in a number.
+40. Write a Python program to find the sum of all prime numbers within a given range.
+
+##
+
+41. Write a Python program to implement binary search.
+42. Write a Python program to implement linear search.
+43. Write a Python program to find pairs in a list whose sum equals a given target.
+44. Write a Python program to merge two sorted lists into one sorted list.
+45. Write a Python program to find the intersection and union of two lists.
+46. Write a Python program to merge two dictionaries.
+47. Write a Python program to sort a dictionary by its values.
+48. Write a Python program to implement a stack using a list.
+49. Write a Python program to implement a queue using a list.
+50. Write a Python program to find the longest substring without repeating characters.
