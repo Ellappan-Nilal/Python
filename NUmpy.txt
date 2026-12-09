@@ -1,0 +1,39 @@
+1. Create a NumPy array containing numbers from 1 to 10.
+2. Create a NumPy array of 10 zeros.
+3. Create a NumPy array of 10 ones.
+4. Create an array of even numbers between 1 and 50.
+5. Convert a Python list into a NumPy array.
+6. Create a 3×3 matrix containing numbers from 1 to 9.
+7. Create a NumPy array containing 10 random integers between 1 and 100.
+8. Create an array of 10 equally spaced numbers between 0 and 100.
+9. Find the shape, size, dimension, and datatype of a NumPy array.
+10. Convert a 1D array into a 3×3 matrix.
+11. Add two NumPy arrays element-wise.
+12. Subtract two NumPy arrays element-wise.
+13. Multiply two NumPy arrays element-wise.
+14. Divide two NumPy arrays element-wise.
+15. Find the square of every element in an array.
+16. Find the square root of every element in an array.
+17. Find the maximum and minimum values in an array.
+18. Calculate the sum and average of all array elements.
+19. Find the median and standard deviation of an array.
+20. Sort a NumPy array in ascending and descending order.
+21. Extract the first and last elements from an array.
+22. Extract the first five elements of an array.
+23. Reverse a NumPy array.
+24. Extract elements from index 2 to index 7.
+25. Extract the first row of a 3×3 matrix.
+26. Extract the last column of a 3×3 matrix.
+27. Extract the middle element of a 3×3 matrix.
+28. Replace all even numbers in an array with zero.
+29. Extract all elements greater than 50 from an array.
+30. Find the indexes of all elements greater than 25.
+31. Create a 4×4 identity matrix.
+32. Transpose a 3×3 matrix.
+33. Reshape a 1D array of 12 elements into a 3×4 matrix.
+34. Join two NumPy arrays using concatenation.
+35. Split an array into three equal parts.
+36. Find unique elements from an array containing duplicate values.
+37. Count how many times each unique value appears in an array.
+38. Calculate row-wise and column-wise sums of a matrix.
+39. Find the element-wise maximum between two arrays.
