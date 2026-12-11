@@ -1,0 +1,50 @@
+*Part A: Inspect*
+1. Load the CSV. Print shape, column names and first 5 rows.
+2. Use info(). Which columns should be numbers but are stored as text? Why?
+3. Count missing values in every column. Which columns already show NaN for NULL / NA / N/A?
+4. City has "-" and Payment Mode has "?". Find them with value_counts, then reload the file with na_values so they become NaN.
+5. Print value_counts of Category and Delivery Status. List all spelling variants.
+
+*Part B: Duplicates*
+6. How many rows are exact duplicates? Show both copies of each, sorted by Order ID.
+7. Drop the exact duplicates and check the new shape.
+
+*Part C: Text columns*
+8. Remove leading/trailing spaces from all text columns in one step.
+9. Make Customer Name consistent (PRIYA RAO, suresh singh -> Priya Rao, Suresh Singh).
+10. Order 1010 still repeats (only name case differed). Find rows with repeated Order ID, keep the first, confirm Order ID is unique.
+11. Convert all emails to lowercase.
+12. Use a regex to list emails not in the form name@domain.tld.
+13. Fix gmial.com, "@gmail" (no .com) and the email with missing "@". Re-run the Q12 check, it must return 0 rows.
+14. City has 13 spellings for 5 cities (Bengalore, Bangalore, Hydrabad, mumbai...). Clean it so only 5 cities remain.
+15. Fix Category: only Books, Clothing, Electronics, Home (books, CLOTHING, Electonics...).
+16. Payment Mode: map COD / cash on delivery -> Cash on Delivery; Upi / upi / Phonepe UPI -> UPI; fix card names; fill missing with Unknown.
+17. Delivery Status: unify delivered / DELIVERED, Canceled -> Cancelled, fill missing with Unknown.
+
+*Part D: Phone*
+18. Convert every phone to a plain 10-digit string (remove +91, spaces, dashes, leading 0).
+19. A valid number has 10 digits and starts with 6-9. Find invalid ones, count them, set them to NaN.
+
+*Part E: Numbers*
+20. Convert Price to float (₹4,500, $ 450, Rs. 1,999, 599.00). Careful: Rs. has a dot.
+21. Convert Quantity to numbers (one value is the word "two").
+22. Quantity 0 or negative is impossible. List those rows and set them to NaN.
+23. Quantity max is 999. Use describe() to spot it, set a sensible limit (10) and replace anything above with NaN.
+24. Flag prices that differ from their product's median by more than 50% (Python Book 4500, Headphones 599, Power Bank 1999). Set them to NaN. Which are definite errors?
+25. Convert Rating to numbers (extract the number from "4 stars").
+26. Ratings must be 1 to 5. Find invalid ones (55, 0, -1) and set them to NaN.
+27. Run describe() on Quantity, Price, Rating. Confirm no impossible values remain.
+
+*Part F: Dates*
+28. Convert Order Date (7 different formats) to datetime. Trap: dayfirst=True flips ISO dates, so parse ISO first, then the rest day-first.
+29. Find the row with the impossible date 31-02-2026. Why does errors="coerce" give NaT?
+30. Add Month, Month Name and Weekday columns. Check no order date is in the future.
+
+*Part G: Missing values and consistency*
+31. Order 1012 has no Customer Name. Rebuild it from the email.
+32. Order 1022 has no email. Build one from the name (ramesh.rao@gmail.com). Is this acceptable? Discuss.
+33. Fill missing City from the same customer's other orders; if none, use Unknown.
+34. Fill missing Price with the median price of the same product.
+35. Fill missing Quantity with the median, convert to int, and add Total Amount = Quantity * Price.
+36. Do not fill Rating. Add a Has Rating column and find the average rating per Category.
+37. Some Category values do not match their Product (Cushion Set as Clothing, T-Shirt as Electronics). Build a Product -> Category lookup and fix them.
