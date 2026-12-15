@@ -48,3 +48,6 @@
 35. Fill missing Quantity with the median, convert to int, and add Total Amount = Quantity * Price.
 36. Do not fill Rating. Add a Has Rating column and find the average rating per Category.
 37. Some Category values do not match their Product (Cushion Set as Clothing, T-Shirt as Electronics). Build a Product -> Category lookup and fix them.
+
+
+
