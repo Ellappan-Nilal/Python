@@ -1,0 +1,73 @@
+*A. Data Understanding*
+1. How many rows and columns does the dataset have? (df.shape)
+2. What is the data type of each column? (df.info())
+3. Show the first 10 and last 5 rows.
+4. How many missing values are in each column?
+5. How many duplicate rows are there?
+6. How many unique orders are there, based on Order_ID?
+7. Run df.describe(). Does anything look odd in Quantity or Unit_Price?
+8. Print all unique values of the City column. How many spellings are wrong?
+
+*B. Data Cleaning*
+9. Remove the duplicate rows.
+10. Check the shape after removing duplicates.
+11. Remove extra spaces from Customer_Name (str.strip).
+12. Convert Customer_Name to Title Case.
+13. Clean Sales_Rep names too (spaces and case).
+14. Lowercase City and fix spellings (Bangalore to Bengaluru, Mysore to Mysuru, Hubli to Hubballi, Mangalore to Mangaluru).
+15. How many unique cities are left after cleaning?
+16. Fix spelling errors in Product_Category ("Mobile Accesories", "Mobile", "Laptop").
+17. Remove double or extra spaces in Category.
+18. Standardize Payment_Mode (CC to Credit Card, DC to Debit Card, upi to UPI).
+19. Remove the rupee symbol, Rs. and commas from Unit_Price.
+20. Convert Unit_Price to float.
+21. Remove the % sign from Discount.
+22. Fill blank Discount values with 0.
+23. Convert Discount to a numeric type.
+24. Convert Order_Date to datetime (it has mixed formats).
+25. Create a new Month column from Order_Date.
+26. Find negative Quantity values and set them to NaN.
+27. Find outliers such as Quantity = 500 and handle them.
+28. Fill missing Quantity with the median.
+
+*C. Cleaning, continued*
+29. Set Rating values outside 1 to 5 (such as 9) to NaN.
+30. Fill missing Rating with the mean.
+31. Fill missing Customer_Name with "Unknown".
+32. Create Total_Amount = Quantity x Unit_Price x (1 - Discount/100). Final check: isna().sum() should be zero.
+
+*D. groupby Analysis*
+33. Find total revenue by city.
+34. Which city has the highest revenue?
+35. Find total revenue by category.
+36. Find average Rating by category.
+37. Count orders by Payment_Mode.
+38. Find total orders and total revenue per Sales_Rep (use agg).
+39. Which Sales_Rep brought in the most revenue?
+40. Find total revenue by month.
+41. Which month had the highest sales?
+42. Find average Discount by category.
+
+*E. Pivot Table*
+43. Build a pivot: rows = City, columns = Product_Category, values = sum of Total_Amount.
+44. Add margins=True to the same pivot to get grand totals.
+45. Build a pivot: rows = Month, columns = Payment_Mode, values = count of orders.
+46. Build a pivot: rows = Sales_Rep, columns = City, values = average Total_Amount (fill_value=0).
+
+*F. Charts*
+47. Draw a horizontal bar chart of revenue by category.
+48. Draw a line chart of monthly revenue, with a title and axis labels.
+49. Draw a pie chart of Payment_Mode with percentages.
+50. Draw a stacked bar chart from the City x Category pivot, and write a 2-line insight (which city or category is best, and why).
+
+*PART 2: 10 CHART QUESTIONS*
+1. Bar chart: Total revenue by category. Highlight the top category.
+2. Horizontal bar chart: Total revenue by city, sorted high to low.
+3. Line chart: Monthly revenue trend, with markers. Name the peak month.
+4. Pie chart: Payment_Mode share (%), using autopct.
+5. Stacked bar chart: City x Category revenue (from the pivot table).
+6. Grouped bar chart: Revenue per Sales_Rep, grouped by City.
+7. Histogram: Distribution of Total_Amount (bins=15). Which range has the most orders?
+8. Box plot: Total_Amount by category. Show the outliers.
+9. Scatter plot: Unit_Price vs Quantity, colored by Category.
+10. Heatmap: Month x Category revenue (seaborn heatmap, annot=True).
